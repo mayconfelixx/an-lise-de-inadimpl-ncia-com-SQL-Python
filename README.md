@@ -123,7 +123,7 @@ ORDER BY taxa_inadimplencia_pct DESC;
 
 **Maycon Félix**  
 Estudante de Análise e Desenvolvimento de Sistemas | Aspirante a Analista de Dados Jr  
-[LinkedIn](https://linkedin.com/in/mayconfelix) • [GitHub](https://github.com/seu-usuario)
+[LinkedIn](https://linkedin.com/in/mayconfelix) • [GitHub](https://github.com/mayconfelixx)
 
 ---
 
